@@ -1,0 +1,169 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding-top: 80px;
+}
+
+.image {
+  width: 400px;
+  height: auto;
+  justify-content: center;
+  text-align: center;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+h1 {
+  text-align: center;
+  margin-top: 30px;
+  border-color: black;
+  font-size: 64px;
+  font-style: italic;
+}
+/* ==========================================
+   ABOUT & SKILLS SECTION STYLING
+   ========================================== */
+#about-me {
+  background-color: #ffffff;
+  padding: 8rem 2rem;
+  font-family: sans-serif;
+}
+
+.profile-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 6rem;
+  max-width: 110rem;
+  margin: 0 auto;
+  flex-wrap: wrap; /* Allows sections to stack vertically on mobile */
+}
+
+/* Base setup for both columns */
+.bio-column,
+.skills-column {
+  flex: 1;
+  min-width: 30rem; /* Keeps layout stable on tablet screen widths */
+}
+
+/* Bio Styling Details */
+.bio-column h2,
+.skills-column h2 {
+  font-size: 2.8rem;
+  color: #1a202c;
+  margin-top: 0;
+  margin-bottom: 2rem;
+}
+
+.bio-lead {
+  font-size: 1.8rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: #2d3748;
+  margin-bottom: 2rem;
+}
+
+.bio-column p {
+  font-size: 1.6rem;
+  line-height: 1.7;
+  color: #4a5568;
+  margin-bottom: 1.5rem;
+}
+
+/* Skills Toolkit Details */
+.skills-subtitle {
+  font-size: 1.6rem;
+  color: #718096;
+  margin-bottom: 2.5rem;
+}
+
+/* Flex Container for the Skills Badges */
+.skills-list {
+  display: flex;
+  flex-wrap: wrap; /* Allows badges to wrap down into beautiful clean rows */
+  gap: 1.2rem;
+}
+
+/* Visual Badges for Each Tech Skill */
+.skill-tag {
+  background-color: #0d324b;
+  color: #23c594; /* Deep premium blue text */
+  border: 0.1rem solid #e2e8f0;
+  border-radius: 5rem; /* Forces pill-shaped rounded edges */
+  padding: 1rem 2rem;
+  font-size: 1.4rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+/* Interactive Hover Indicator */
+.skill-tag:hover {
+  background-color: #ebf8ff; /* Soft blue background pop */
+  border-color: #bee3f8;
+  transform: translateY(-0.2rem);
+}
+/* Container bar styling */
+.simple-nav {
+  background-color: #7fddbe; /* Clean white background */
+  color: white;
+  font-weight: 800;
+  font-size: large;
+  border-bottom: 1px solid #0961a3; /* Subtle separation line */
+  position: fixed; /* Sticks the header to the top when scrolling */
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  color: #ffffff;
+}
+
+/* Inner alignment wrapper */
+.nav-container {
+  display: flex;
+  justify-content: space-between; /* Pushes logo left and contact right */
+  align-items: center; /* Centers both items vertically */
+  max-width: 1200px; /* Limits the width on giant desktop screens */
+  margin: 0 auto; /* Centers the container box itself */
+  padding: 15px 20px; /* Breathing room top/bottom and left/right */
+  box-sizing: border-box; /* Keeps calculations safe */
+  padding-bottom: 30px;
+}
+.nav-logo {
+  height: 40px; /* Forces the huge image down to perfectly fit the nav bar */
+  width: auto; /* CRITICAL: Keeps the original proportions so it doesn't look squished */
+  max-width: 100%; /* Safe layout boundary constraint */
+  display: block; /* Removes sneaky invisible spacing gaps below the image */
+}
+/* 1. Setup the parent container */
+.image-container {
+  position: relative;
+  display: inline-block; /* Keeps the container tightly wrapped around the image size */
+}
+
+/* 2. Style the image to behave normally */
+.image-container img {
+  display: block;
+  width: 100%; /* Adjust this value based on your layout needs */
+  height: auto;
+}
+
+/* 3. Force the heading to sit over the image */
+.image-container h1 {
+  position: absolute;
+
+  /* Positioning coordinates (Choose ONE style below) */
+  top: 50%; /* Moves down to the center vertical axis */
+  left: 50%; /* Moves right to the center horizontal axis */
+  transform: translate(-50%, -50%); /* Perfect centering formula */
+
+  /* Design and Readability tweaks */
+  color: #ffffff; /* Makes the text visible on darker images */
+  margin: 0; /* Removes default browser margins */
+  text-align: center;
+  white-space: nowrap;
+}

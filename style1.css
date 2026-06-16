@@ -1,0 +1,9 @@
+.centered-title {
+  text-align: center;
+  font-family: sans-serif; /* Optional: sets a clean, modern text font */
+}
+.content-box {
+  /* Adds exactly 30 pixels of inner spacing on the left side */
+  padding-left: 30px; 
+}
+Use code with caution.
